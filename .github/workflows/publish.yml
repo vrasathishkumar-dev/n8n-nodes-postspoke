@@ -6,6 +6,7 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    environment: NPM_TOKEN # holds the NPM_TOKEN secret
     permissions:
       id-token: write # npm provenance / trusted publishing
       contents: read
