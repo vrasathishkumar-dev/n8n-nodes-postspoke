@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-postspoke",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n nodes for PostSpoke: create, schedule and manage social posts, and trigger workflows when posts publish or fail",
   "license": "MIT",
   "homepage": "https://github.com/vrasathishkumar-dev/n8n-nodes-postspoke",
